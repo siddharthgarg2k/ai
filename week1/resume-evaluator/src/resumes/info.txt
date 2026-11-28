@@ -1,0 +1,1 @@
+Keep PDF of the resumes you want to run evaluator on.
