@@ -85,8 +85,12 @@ When finished:
 Final Answer: Your answer.
 """
 
+# user_prompt = f"""
+# I have 100000 rupees and I can afford an additional EMI on 50000 rupees. Which iPhone should I buy?
+# """
+
 user_prompt = f"""
-I have 100000 rupees and I can afford an additional EMI on 50000 rupees. Which iPhone should I buy?
+I have 150000 rupees. Which iPhone can I afford and how much money I'll be left with for each affordable option?
 """
 
 def run_agent(prompt: str) -> None:
